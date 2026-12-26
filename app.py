@@ -32,11 +32,11 @@ STYLE = """
 
 EMPTY_STATE = """
 <div class="step-card"><div class="step-number">1</div><div>
-  <div class="step-title">Add your API key</div>
-  <div class="step-text">Enter a Gemini API key in the sidebar. A free key is available from Google AI Studio.</div>
+  <div class="step-title">Upload Your PDF</div>
+  <div class="step-text">Select and upload a PDF document to get started.</div>
 </div></div>
 <div class="step-card"><div class="step-number">2</div><div>
-  <div class="step-title">Upload and process a PDF</div>
+  <div class="step-title">Process Your Document</div>
   <div class="step-text">The document is split into sections and indexed for search.</div>
 </div></div>
 <div class="step-card"><div class="step-number">3</div><div>
